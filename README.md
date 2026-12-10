@@ -1,2 +1,2 @@
-# CSCU9M3-Gender-Statistics
-Data analysis of gender inequality in education and labour force participation using Python.
+# CSCU9M3-Proof-of-Process
+Development process for CSCU9M3 assignment.
